@@ -87,8 +87,9 @@ oauthlib==4.0.1
     #   django-oauth-toolkit
     #   requests-oauthlib
     #   social-auth-core
-pyasn1==0.6.1
+pyasn1==0.6.5
     # via
+    #   -r requirements/requirements_authentication.in
     #   pyasn1-modules
     #   python-ldap
 pyasn1-modules==0.4.2
@@ -116,13 +117,13 @@ redis==8.1.0
     # via
     #   -r requirements/requirements_redis_client.in
     #   django-redis
-regex==2026.7.19
-    # via -r requirements/requirements.in
 referencing==0.36.2
     # via
     #   -r requirements/requirements_api_documentation.in
     #   jsonschema
     #   jsonschema-specifications
+regex==2026.7.19
+    # via -r requirements/requirements.in
 requests==2.32.5
     # via
     #   -r requirements/requirements_jwt_consumer.in
