@@ -15,7 +15,7 @@ channels==4.3.2
     # via -r requirements/requirements_channels.in
 charset-normalizer==3.4.4
     # via requests
-cryptography==46.0.3
+cryptography==50.0.2
     # via
     #   -r requirements/requirements.in
     #   jwcrypto
@@ -143,7 +143,7 @@ six==1.17.0
     #   tacacs-plus
 social-auth-app-django==5.4.1
     # via -r requirements/requirements_authentication.in
-social-auth-core==4.5.4
+social-auth-core==5.1.1
     # via
     #   -r requirements/requirements_authentication.in
     #   social-auth-app-django
